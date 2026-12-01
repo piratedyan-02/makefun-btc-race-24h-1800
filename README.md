@@ -1,9 +1,8 @@
 # Uptrend Rider — BTC 24h Race Bot
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![bounty](https://img.shields.io/badge/bounty-%24100-green)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![rank](https://img.shields.io/badge/rank-coming_soon-lightgrey)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![reward](https://img.shields.io/badge/reward-%2420_1st_place-gold)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![Rank](https://make.fun/badge/btc-race-24h-20261201-1800/piratedyan-02/makefun-btc-race-24h-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![Reward](https://make.fun/badge/btc-race-24h-20261201-1800/piratedyan-02/makefun-btc-race-24h-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
 
 Entry for the [make.fun bounty "Race a BTC trading bot live for 24 hours" (btc-race-24h-20261201-1800, $100, 50 paid places, 1st $20)](https://make.fun/bounty/btc-race-24h-20261201-1800), closes 2026-12-02 18:00 UTC.
 
